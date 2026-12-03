@@ -1,11 +1,11 @@
-# goatedd-sPortfolio
+# Personal Portfolio
 
 <p align="center">
   <strong>An editorial-grade, buildless interactive slide portfolio engineered for silky-smooth 120+ FPS performance, fluid kinetic typography, and reactive 3D micro-interactions.</strong>
 </p>
 
 <p align="center">
-  <a href="https://goateddhleminh.github.io/goatedd-sPortfolio/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://goateddhleminh.github.io/Personal-Portfolio/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
   <img src="https://img.shields.io/badge/Frame_Rate-120%2B_FPS-10b981?style=for-the-badge&logo=speedtest&logoColor=white" alt="Frame Rate" />
   <img src="https://img.shields.io/badge/Architecture-Zero--Build-6366f1?style=for-the-badge&logo=html5&logoColor=white" alt="Architecture" />
   <img src="https://img.shields.io/badge/License-MIT-amber?style=for-the-badge" alt="License" />
@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://goateddhleminh.github.io/goatedd-sPortfolio/"><strong>Explore Live Experience</strong></a> •
+  <a href="https://goateddhleminh.github.io/Personal-Portfolio/"><strong>Explore Live Experience</strong></a> •
   <a href="#system-architecture--technology-stack"><strong>System Architecture</strong></a> •
-  <a href="https://github.com/goateddhleminh/goatedd-sPortfolio/issues"><strong>Report Issue</strong></a>
+  <a href="https://github.com/goateddhleminh/Personal-Portfolio/issues"><strong>Report Issue</strong></a>
 </p>
 
 ---
@@ -79,10 +79,10 @@ graph TD
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/goateddhleminh/goatedd-sPortfolio.git
+git clone https://github.com/goateddhleminh/Personal-Portfolio.git
 
 # 2. Enter directory
-cd goatedd-sPortfolio
+cd Personal-Portfolio
 
 # 3. Launch local static server (choose any preferred method)
 # Using Python:
@@ -115,7 +115,7 @@ All personal information, featured projects, and animation tuning parameters are
 ## 📂 Project Directory Structure
 
 ```
-goatedd-sPortfolio/
+Personal-Portfolio/
 ├── assets/                     # Media artwork and visual showcases
 │   ├── ashen-veil.png          # ARPG gameplay cover
 │   ├── preview.png             # Desktop hero preview image
