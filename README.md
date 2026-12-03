@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://goateddhleminh.github.io/Personal-Portfolio/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://personal-portfolio-goateddhleminh.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
   <img src="https://img.shields.io/badge/Frame_Rate-120%2B_FPS-10b981?style=for-the-badge&logo=speedtest&logoColor=white" alt="Frame Rate" />
   <img src="https://img.shields.io/badge/Architecture-Zero--Build-6366f1?style=for-the-badge&logo=html5&logoColor=white" alt="Architecture" />
   <img src="https://img.shields.io/badge/License-MIT-amber?style=for-the-badge" alt="License" />
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://goateddhleminh.github.io/Personal-Portfolio/"><strong>Explore Live Experience</strong></a> •
+  <a href="https://personal-portfolio-goateddhleminh.vercel.app"><strong>Explore Live Experience</strong></a> •
   <a href="#system-architecture--technology-stack"><strong>System Architecture</strong></a> •
   <a href="https://github.com/goateddhleminh/Personal-Portfolio/issues"><strong>Report Issue</strong></a>
 </p>
